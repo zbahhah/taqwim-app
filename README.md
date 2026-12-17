@@ -26,7 +26,7 @@ Taqwim is a free app with no ads and no accounts. It gives:
 | Platform | Where |
 |---|---|
 | Android | Google Play (coming soon), or the APK in [Releases](https://github.com/zbahhah/taqwim-app/releases) |
-| iPhone and iPad | App Store (coming soon) |
+| iPhone and iPad | [App Store](https://apps.apple.com/app/id6834845289) |
 | Windows, macOS, Linux | the installers in [Releases](https://github.com/zbahhah/taqwim-app/releases) |
 | Web | [the web version](https://zbahhah.github.io/taqwim-app/app/), in the browser |
 
@@ -51,7 +51,7 @@ To report a problem or suggest something, open an [issue](https://github.com/zba
 | النظام | المصدر |
 |---|---|
 | أندرويد | Google Play (قريبًا)، أو ملف APK في [الإصدارات](https://github.com/zbahhah/taqwim-app/releases) |
-| iPhone وiPad | App Store (قريبًا) |
+| iPhone وiPad | [App Store](https://apps.apple.com/app/id6834845289) |
 | Windows وmacOS وLinux | ملفات التثبيت في [الإصدارات](https://github.com/zbahhah/taqwim-app/releases) |
 | الويب | [النسخة على الويب](https://zbahhah.github.io/taqwim-app/app/)، في المتصفح |
 
